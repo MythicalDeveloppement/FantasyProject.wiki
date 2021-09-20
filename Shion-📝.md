@@ -4,6 +4,9 @@ Ce fichier de logs recense toutes les logs des 12 autres plugins. Il possède un
 
 # 🇬🇧 
 
+Shion is the logging plugin of FantasyProject. It is able to write or not a log file.
+This log file lists all the logs of the 12 other plugins. It has an API allowing Sanctuary to dispatch all the requests concerning it.
+
 #Exemple :
 
 * `[MM-dd-yyyy - hh:mm'ss ] {Plugin} : logs`
