@@ -9,5 +9,5 @@ This log file lists all the logs of the 12 other plugins. It has an API allowing
 
 #Exemple :
 
-* `[MM-dd-yyyy - hh:mm'ss ] {Plugin} : logs`
-* `[09-24-2001 - 12:50:23 ] {ElCid} : John have been slained by Doe`
+* `[MM-dd-yyyy - hh:mm'ss ] @Type {Plugin} : logs`
+* `[09-24-2001 - 12:50:23 ] @Game {ElCid} : John have been slained by Doe`
